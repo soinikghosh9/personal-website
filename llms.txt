@@ -9,7 +9,8 @@ Soinik Ghosh's PhD at the School of Biomedical Engineering, IIT (BHU) Varanasi, 
 - Screening and triage for dementia: EEG tools that help clinicians decide who needs a full cognitive assessment, using simpler recordings.
 - Epilepsy monitoring and seizure forecasting: patient-adaptive methods to detect seizures and estimate when seizure risk is rising.
 - Automated medical image processing: pipelines that prepare, check and analyse images across medical imaging modalities.
-- A lightweight local agentic harness: a harness and orchestration layer on open models, for long and complex tasks, that runs on an 8 GB laptop GPU, so data stay on the device.
+- A lightweight local agentic harness: a harness and orchestration layer on open models, for long and complex tasks, that runs on a laptop GPU, so data stay on the device.
+- Software and AI workflows for specific industries (forward deployed engineering): works directly with companies and clients to understand a use case, then builds software, automations and local AI workflows for it.
 - Hridae: wearable monitoring devices, ECG models, ML-accelerated digital twins from medical images and analysis software for precision cardiology and neurology.
 - Cognitive assessment app: short offline cognitive tasks that track change in each person over time, to support screening.
 
@@ -39,4 +40,4 @@ Soinik Ghosh's PhD at the School of Biomedical Engineering, IIT (BHU) Varanasi, 
 ## Optional
 
 - Also an independent artist, musician and filmmaker ([IMDb](https://www.imdb.com/name/nm14161356/)).
-- Open to research and engineering roles, internships and collaborations in clinical AI, medical imaging, on-device AI and AI agents.
+- Open to research and engineering roles, internships and collaborations in clinical AI, medical imaging, on-device AI, AI agents and forward deployed engineering.

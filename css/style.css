@@ -224,8 +224,9 @@ main, .footer { position: relative; z-index: 1; }
 
 /* About */
 .about__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 56px; color: var(--ink-2); }
-.skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 64px; }
+.skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 64px; }
 .skills div { border-top: 1px solid var(--line-strong); padding-top: 14px; }
+.skills div:last-child { grid-column: span 2; }
 .skills dt { font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; }
 .skills dd { font-size: 0.9rem; color: var(--ink-3); line-height: 1.5; }
 .bio { margin-top: 48px; border-block: 1px solid var(--line); }
@@ -433,6 +434,7 @@ a.build:hover .build__trace path { opacity: 1; animation: trace 1.6s var(--ease)
   body { font-size: 1rem; }
   .skills { grid-template-columns: 1fr; gap: 0; }
   .skills div { padding-block: 12px; }
+  .skills div:last-child { grid-column: auto; }
   .pub { grid-template-columns: 1fr; gap: 4px; }
   .socials a, .contact__links a { width: 40px; height: 40px; }
 }
