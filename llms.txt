@@ -18,7 +18,7 @@ Soinik Ghosh's PhD at the School of Biomedical Engineering, IIT (BHU) Varanasi, 
 
 ## Featured paper
 
-- [Decomposing a clinical EEG montage for low-channel cognitive triage: placement, age referencing and output design](https://github.com/soinikghosh9/lowchannel-eeg-triage): S. Ghosh, R. N. Chaurasia, S. Sharma, N. Sharma. Accepted at GlobalSouthAI @ NeurIPS 2026. Code on GitHub.
+- [Decomposing a clinical EEG montage for low-channel cognitive triage: placement, age referencing and output design](https://github.com/soinikghosh9/lowchannel-eeg-triage): S. Ghosh, R. N. Chaurasia, S. Sharma, N. Sharma. Accepted at GlobalSouthAI, an affinity event at NeurIPS 2026. Code on GitHub.
 
 ## Publications
 
