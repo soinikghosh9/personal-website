@@ -5,11 +5,11 @@
 %----------------------------------------------------------------------------------------
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[sc]{mathpazo} % Palatino
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
 \linespread{1.05}
 
 \usepackage{graphicx}
-\usepackage{tikz} % circular photo
 \usepackage[margin=0.5in, top=0.5in]{geometry}
 \usepackage[usenames,dvipsnames]{xcolor}
 \usepackage{hyperref}
@@ -21,8 +21,8 @@
 \usepackage{needspace}
 
 % COLORS: deep teal, matched to the website
-\definecolor{Accent}{RGB}{15, 64, 72}
-\definecolor{Muted}{RGB}{80, 96, 100}
+\definecolor{Accent}{RGB}{20, 20, 20}
+\definecolor{Muted}{RGB}{107, 107, 107}
 
 \hypersetup{
     colorlinks=true,
@@ -33,7 +33,7 @@
 }
 
 \titleformat{\section}{
-  \vspace{-6pt}\scshape\raggedright\large\bfseries\color{Accent}
+  \vspace{-6pt}\raggedright\large\bfseries\color{Accent}
 }{}{0em}{}[\color{Accent}\titlerule \vspace{-4pt}]
 
 \setlist[itemize]{leftmargin=*, noitemsep, topsep=2pt, parsep=2pt}
@@ -61,15 +61,8 @@
 %	HEADER
 %----------------------------------------------------------------------------------------
 \noindent
-\begin{minipage}[c]{0.18\textwidth}
-    \begin{tikzpicture}
-        \clip (0,0) circle (1.25cm);
-        \node at (0,0) {\includegraphics[width=2.5cm]{profile-photo.jpeg}};
-    \end{tikzpicture}
-\end{minipage}
-\hfill
-\begin{minipage}[c]{0.78\textwidth}
-    {\fontsize{28pt}{28pt}\selectfont\scshape\bfseries\color{Accent} Soinik Ghosh} \\[4pt]
+\begin{minipage}[c]{\textwidth}
+    {\fontsize{28pt}{28pt}\selectfont\bfseries\color{Accent} Soinik Ghosh} \\[4pt]
     {\large PhD Researcher, Biomedical Engineering \textbullet{} Co-Founder, Hridae Medical Technologies} \\[6pt]
 
     \small

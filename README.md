@@ -16,7 +16,7 @@ Personal research site of Soinik Ghosh. Static HTML, CSS and vanilla JS, served 
 
 ## Updating the CV PDF
 
-`CV.tex` is the editable LaTeX source (compile on Overleaf with `profile-photo.jpeg`). `cv-print/cv.html` mirrors it and can be printed without LaTeX. Keep the two sources in sync. Print the HTML file to `documents/Soinik_Ghosh_CV.pdf` with browser headers and footers disabled.
+`CV.tex` is the editable LaTeX source (compile on Overleaf). `cv-print/cv.html` mirrors it and can be printed without LaTeX. Keep the two sources in sync. Print the HTML file to `documents/Soinik_Ghosh_CV.pdf` with browser headers and footers disabled.
 
 Then set the PDF's author, subject and keywords:
 

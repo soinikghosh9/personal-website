@@ -11,7 +11,7 @@ writer.add_metadata({
     '/Title': 'Soinik Ghosh, Curriculum Vitae',
     '/Author': 'Soinik Ghosh',
     '/Subject': 'CV of Soinik Ghosh, PhD researcher in biomedical engineering at IIT (BHU) Varanasi: '
-                'AI for clinical neurophysiology and medical imaging',
+                'computational neuroscience, time-series prediction and specialist AI models',
     '/Keywords': 'Soinik Ghosh, CV, clinical AI, EEG, medical imaging, biomedical engineering, IIT (BHU), Hridae',
 })
 with open(path, 'wb') as f:
