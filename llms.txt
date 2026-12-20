@@ -10,6 +10,8 @@ Soinik Ghosh's PhD at the School of Biomedical Engineering, IIT (BHU) Varanasi, 
 - Epilepsy monitoring and seizure forecasting: patient-adaptive methods to detect seizures and estimate when seizure risk is rising.
 - Automated medical image processing: pipelines that prepare, check and analyse images across medical imaging modalities.
 - A lightweight local agentic harness: a harness and orchestration layer on open models, for long and complex tasks, that runs on a laptop GPU, so data stay on the device. Overview: https://github.com/soinikghosh9/bonsai-studio
+- Hridae Studio, a workstation in development where clinicians review EEG, ECG and heart sounds and see the reason behind each automated finding. Overview: https://github.com/soinikghosh9/hridae-studio
+- ArtEEG, a real-time EEG cleaning tool in progress, for any electrode layout. Overview: https://github.com/soinikghosh9/arteeg
 - TradePilot, a trading research assistant where agents propose, fixed rules size or refuse, and a person approves (paper trading only). Overview: https://github.com/soinikghosh9/tradepilot
 - Tea pest guide, an offline Android app in development for tea estates in North East India. Overview: https://github.com/soinikghosh9/tea-pest-guide
 - Software and AI workflows for specific industries (forward deployed engineering): works directly with companies and clients to understand a use case, then builds software, automations and local AI workflows for it.
